@@ -1,0 +1,68 @@
+/* Background full halaman */
+body {
+  font-family: Arial, sans-serif;
+  background: #e8f5e9; /* Hijau muda */
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Card Login */
+.login-container {
+  width: 350px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* Judul */
+.login-container h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #007f3a; /* Hijau Gojek */
+}
+
+/* Input */
+.login-container input[type="text"],
+.login-container input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 2px solid #007f3a;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* Tombol Login */
+.login-container button {
+  width: 100%;
+  background: #007f3a;
+  color: #ffffff;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background: #009b4c;
+}
+
+/* Link daftar */
+.login-container a {
+  display: block;
+  margin-top: 12px;
+  color: #007f3a;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.login-container a:hover {
+  text-decoration: underline;
+}

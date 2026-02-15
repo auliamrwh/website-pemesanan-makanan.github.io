@@ -1,0 +1,138 @@
+/* ===========================
+   GLOBAL STYLE
+=========================== */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f6fff7;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #009517;
+  padding: 18px 25px;
+  color: white;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+.header h1 {
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.header a.btn,
+.header a.btn-logout {
+  background: white;
+  padding: 10px 18px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin-left: 10px;
+  font-weight: 600;
+  transition: 0.2s;
+  color: #009517;
+  border: none;
+}
+
+.header a.btn:hover {
+  background: #dfffe4;
+  transform: translateY(-2px);
+}
+
+.header a.btn-logout {
+  background: #ff4b4b;
+  color: white;
+}
+
+.header a.btn-logout:hover {
+  background: #d93636;
+}
+
+/* ===========================
+   MENU GRID
+=========================== */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  padding: 25px;
+}
+
+/* ===========================
+   CARD ITEM
+=========================== */
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 15px;
+  text-align: center;
+  transition: 0.2s;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.menu-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+h3 {
+  margin-top: 12px;
+  margin-bottom: 5px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.note {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+.btn.small {
+  background: #00a322;
+  padding: 10px 15px;
+  border-radius: 30px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: 600;
+}
+
+.btn.small:hover {
+  background: #007818;
+  transform: translateY(-2px);
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+.footer {
+  background-color: #e9fbe7;
+  padding: 18px;
+  text-align: center;
+  margin-top: 25px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #007818;
+}

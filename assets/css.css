@@ -1,0 +1,303 @@
+assets/css.css — GOJEK UI THEME
+
+/* Colors */
+:root {
+  --bg: #f5f6f8;
+  --card: #ffffff;
+  --primary: #00aa13;
+  --primary-dark: #008f10;
+  --text-dark: #1b1e21;
+  --muted: #6b7280;
+  --radius: 14px;
+  --shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Global Body */
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text-dark);
+  line-height: 1.5;
+}
+
+/* Body khusus halaman login */
+body.login-page {
+  font-family: Arial, sans-serif;
+  background: #e8f5e9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Card Login */
+.login-container {
+  width: 350px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #007f3a;
+}
+
+.login-container input[type="text"],
+.login-container input[type="password"],
+.login-container input[type="email"] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 2px solid #007f3a;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.login-container button {
+  width: 100%;
+  background: #007f3a;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background: #009b4c;
+}
+
+.login-container a {
+  display: block;
+  margin-top: 12px;
+  color: #007f3a;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.login-container a:hover {
+  text-decoration: underline;
+}
+
+/* Layout umum */
+.container {
+  max-width: 1080px;
+  margin: 30px auto;
+  padding: 0 18px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+/* Buttons */
+.btn {
+  background: var(--primary);
+  padding: 9px 16px;
+  border-radius: var(--radius);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+/* Back Button */
+.back-btn {
+  background: #111;
+  margin-bottom: 12px;
+}
+
+.back-btn:hover {
+  background: #000;
+}
+
+/* Menu Grid */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.menu-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Card Menu */
+.card {
+  background: var(--card);
+  padding: 18px;
+  border-radius: var(--radius);
+  border: 1px solid #e9e9e9;
+  box-shadow: var(--shadow);
+  transition: 0.24s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  margin-top: 30px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* ============================= */
+/* PAGE LOGIN PELANGGAN */
+/* ============================= */
+
+body.login-page {
+  background: #e8f5e9 !important; /* hijau muda */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 0;
+}
+
+.login-container {
+  width: 350px;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0px 4px 18px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 18px;
+  font-size: 24px;
+  color: #007f3a; /* hijau gojek */
+  font-weight: 700;
+}
+
+/* Input Form */
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 2px solid #00aa13;
+  font-size: 15px;
+}
+
+/* Tombol Login */
+.login-container button {
+  width: 100%;
+  background: #00aa13;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+.login-container button:hover {
+  background: #008f10;
+}
+
+/* Link Daftar */
+.login-container a {
+  margin-top: 12px;
+  display: inline-block;
+  font-size: 14px;
+  text-decoration: none;
+  color: #008f10;
+}
+
+.login-container a:hover {
+  text-decoration: underline;
+}
+/* ADMIN LOGIN STYLE */
+
+.login-box {
+  width: 360px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.14);
+  text-align: center;
+}
+
+.login-box h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  color: #007f3a;
+}
+
+/* Form label */
+.form-group {
+  text-align: left;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+/* Input login */
+.form-group .input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #007f3a;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* Tombol login */
+.login-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.login-actions .btn {
+  flex: 1;
+  text-align: center;
+}
